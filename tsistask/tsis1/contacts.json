@@ -1,0 +1,46 @@
+﻿[
+    {
+        "name": "Асель",
+        "email": "asel.j@gmail.com",
+        "birthday": "1995-04-20",
+        "group_name": "Family",
+        "phones": [
+            {
+                "phone": "+77071234567",
+                "type": "mobile"
+            },
+            {
+                "phone": "+77273334455",
+                "type": "home"
+            }
+        ]
+    },
+    {
+        "name": "Бауыржан",
+        "email": "baka.t@dev.kz",
+        "birthday": "1989-12-01",
+        "group_name": "Work",
+        "phones": [
+            {
+                "phone": "+77019998877",
+                "type": "work"
+            }
+        ]
+    },
+    {
+        "name": "Гүлназ",
+        "email": "gulnaz.s@yandex.kz",
+        "birthday": "1993-08-15",
+        "group_name": "Friend",
+        "phones": [
+            {
+                "phone": "+77051112233",
+                "type": "mobile"
+            },
+            {
+                "phone": "+77002223344",
+                "type": "mobile"
+            }
+        ]
+    }
+]
